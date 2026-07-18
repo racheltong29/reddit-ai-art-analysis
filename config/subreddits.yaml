@@ -1,0 +1,54 @@
+# Seed subreddit list for the CMU AI-art-detection study.
+#
+# discovery_keywords are used by src/subreddit_discovery.py to search for additional
+# candidates via PRAW's subreddit search; `include` is the manually reviewed set actually
+# used for data collection; `exclude` lists subreddits that were considered and rejected,
+# with the reason, so the exclusion decision is auditable.
+
+discovery_keywords:
+  - art
+  - drawing
+  - illustration
+  - painting
+  - sketch
+  - digital art
+  - concept art
+  - fanart
+
+include:
+  - name: Art
+    note: general visual art, largest hub
+  - name: drawing
+    note: general drawing
+  - name: painting
+    note: general painting
+  - name: Illustration
+    note: general illustration
+  - name: conceptart
+    note: concept art / entertainment design
+  - name: DigitalPainting
+    note: digital painting genre
+  - name: pixelart
+    note: pixel art genre
+  - name: Watercolor
+    note: watercolor genre
+  - name: traditionalart
+    note: non-digital media
+  - name: sketches
+    note: sketch-focused
+  - name: characterdrawing
+    note: character design/fanart
+  - name: ArtFundamentals
+    note: critique/learning focused, still visual-art-centric
+  - name: ArtCrit
+    note: critique focused, includes attached artwork
+
+exclude:
+  - name: aiArt
+    reason: dedicated AI-art subreddit; excluded to keep the sample centered on organic art
+      communities where AI origin is not already disclosed by convention.
+  - name: memes
+    reason: not visual-art-focused; meme format, not artwork discussion.
+  - name: artpls
+    reason: request board, not original-artwork discussion; description ambiguous, sampled
+      5 recent posts and found mostly "will draw for" requests rather than finished pieces.

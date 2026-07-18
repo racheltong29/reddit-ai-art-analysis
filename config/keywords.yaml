@@ -1,0 +1,35 @@
+# Multi-tier keyword filter used by src/keyword_filter.py
+
+# Tier 1: explicit text-to-image tool names. A hit here is unambiguous.
+tools:
+  - Midjourney
+  - Stable Diffusion
+  - DALL-E
+  - DALL·E
+  - Craiyon
+  - Artbreeder
+  - NightCafe
+  - Firefly
+  - Leonardo.Ai
+  - Playground AI
+
+# Tier 2: phrasal combinations. A hit requires one term from `ai_terms` within a short
+# window of one term from `creation_verbs` (see src/keyword_filter.py::PHRASE_WINDOW).
+ai_terms:
+  - AI
+  - A\.I\.
+  - Artificial Intelligence
+  - Neural Network
+  - Machine Learning
+
+creation_verbs:
+  - generated
+  - generate
+  - created
+  - create
+  - made
+  - make
+  - drawn
+  - draw
+  - painted
+  - paint
